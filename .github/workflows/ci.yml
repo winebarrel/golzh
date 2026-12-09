@@ -26,6 +26,11 @@ jobs:
           lha --version || true
       - name: Fetch archives made by other LHA tools
         run: git clone --depth 1 https://github.com/fragglet/lhasa.git "$RUNNER_TEMP/lhasa"
-      - run: make
+      - run: make TEST_OPTS='-coverprofile=coverage.txt -covermode=atomic'
         env:
           LZH_TEST_ARCHIVES: ${{ runner.temp }}/lhasa/test/archives
+      - uses: codecov/codecov-action@v6
+        with:
+          token: ${{ secrets.CODECOV_TOKEN }}
+          files: coverage.txt
+          fail_ci_if_error: true
