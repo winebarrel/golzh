@@ -7,7 +7,7 @@ vet:
 
 .PHONY: test
 test:
-	go test -short ./...
+	go test -short ./... $(TEST_OPTS)
 
 .PHONY: build
 build:

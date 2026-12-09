@@ -1,5 +1,8 @@
 # golzh
 
+[![CI](https://github.com/winebarrel/golzh/actions/workflows/ci.yml/badge.svg)](https://github.com/winebarrel/golzh/actions/workflows/ci.yml)
+[![codecov](https://codecov.io/gh/winebarrel/golzh/graph/badge.svg)](https://codecov.io/gh/winebarrel/golzh)
+
 A pure Go implementation of the LHA (.lzh) archive format, usable both as a library and as a command-line tool.
 
 ## Features
